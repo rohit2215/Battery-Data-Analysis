@@ -1,113 +1,136 @@
 🔋 Battery Degradation Modelling – README
 
-A complete pipeline for battery health analysis, degradation modelling, and predictive forecasting.
+A complete pipeline for battery health analysis, degradation modelling, and predictive forecasting using Python and machine learning.
 
 📘 Overview
 
-This project implements a 12-step, end-to-end analytical framework to understand lithium-ion battery behavior, quantify degradation, and predict future performance using machine learning.
-It is designed to handle real-world battery test data, perform deep diagnostics, and generate actionable insights for cycle life prediction, State of Health (SoH) estimation, and failure identification.
+This project implements a 12-step, end-to-end analytical framework designed to:
+
+Understand lithium-ion battery behaviour
+
+Quantify degradation across operating cycles
+
+Predict future performance using ML models
+
+Identify failure mechanisms and end-of-life thresholds
+
+It supports real-world battery test datasets, performs full diagnostics, and generates actionable insights for:
+
+Cycle life prediction
+
+State of Health (SoH) estimation
+
+Efficiency and C-rate analysis
+
+Data-driven battery performance evaluation
 
 🧩 Key Features
 1. Automated Data Processing
 
-Intelligent file detection & loading
+Smart file detection & automatic dataset loading
 
-Schema validation and integrity checks
+Schema validation + column consistency checks
 
-Merging multi-session battery datasets
+Multi-session dataset merging
 
-Comprehensive data quality reporting
+Full data quality reporting (missing values, invalid rows, duplicates)
 
 2. Exploratory & Statistical Analysis
 
-Univariate & bivariate parameter analysis
+Univariate & bivariate variable exploration
 
-Distribution studies (Voltage, Current, Capacity, Temperature)
+Distribution analysis (Voltage, Current, Capacity, Energy, Temperature)
 
-Operational boundary checks (2.9–4.2 V, C-rate compliance)
+Operational limit compliance checks (Voltage 2.9–4.2V, C-rate)
 
 3. Charge/Discharge Phase Separation
 
-Current-based classification of charging, discharging, rest states
+Current-based classification into:
 
-Independent modelling of charge vs discharge behavior
+Charging (I > 0)
+
+Discharging (I < 0)
+
+Rest (I = 0)
+
+Independent study of charge vs discharge performance
 
 4. Capacity & Efficiency Analysis
 
-Per-cycle charge/discharge capacity extraction
+Per-cycle charge and discharge capacity calculation
 
-Coulombic efficiency calculation
+Coulombic efficiency computation
 
-Phase-specific degradation insights
+Identification of phase-specific degradation patterns
 
 5. C-Rate Normalization & Impact Study
 
-C-rate computation from current & nominal capacity
+C-rate = Current / Nominal Capacity
 
-Stress-dependent performance evaluation
+Stress-level analysis (2C–3C operation)
 
-Rate capability analysis
+Rate capability and performance evaluation
 
 6. Predictive Machine Learning Models
 
-Polynomial Regression (Degree 1–3 tested)
+Polynomial Regression (Degree 1–3)
 
-Capacity forecasting up to 150+ cycles
+Forecasting future capacity up to 150+ cycles
 
-High-accuracy R² scores (up to 0.97)
+High model accuracy (R² up to 0.97)
 
 7. State of Health (SoH) Framework
 
-Baseline capacity from first 5 stable cycles
+Baseline SoH from first 5 stable cycles
 
-Cycle-wise SoH calculation
+Cycle-wise SoH computation
 
-End-of-life (80% SoH) detection
+End-of-life (80% threshold) detection
 
-8. Interactive Visual Dashboard
+8. Visualization Dashboard
 
-Voltage-capacity curves colored by cycle
+Voltage–capacity curves colored by cycle
 
-Efficiency & energy trends
+Capacity fade and degradation trends
 
-Capacity fade plots
+Efficiency profiles
 
 C-rate relationships
 
 9. Comprehensive Reporting
 
-Failure diagnosis
-
-Degradation pattern classification
+Failure diagnosis & degradation mechanism analysis
 
 Technical + business impact assessment
 
-End-of-project conclusions & recommendations
+Final conclusions & recommendations
 
 🛠️ Technologies Used
 
-Python (Pandas, NumPy, Matplotlib, Scikit-learn)
+Python
 
-EDA Tools for visualization
+Pandas, NumPy
 
-Machine Learning for predictive modelling
+Matplotlib, Seaborn
 
-Statistical diagnostics for data validation
+Scikit-learn
+
+Statistical diagnostics & EDA tools
 
 🎯 Use Cases
 
 Battery R&D laboratories
 
-Electric vehicle (EV) battery analysis
+Electric vehicle (EV) battery evaluation
 
-Energy storage systems
+Energy storage system (ESS) analysis
 
-Predictive maintenance
+Predictive maintenance + fleet analytics
 
-Battery manufacturing QA/QC
+Manufacturing QA/QC validation
 
-Academic & industrial research
+Academic + industrial research
 
 📌 Summary
 
-This project provides a complete analytical ecosystem for battery health modelling — from data ingestion and phase separation to ML-based forecasting and SoH estimation. It is ideal for research, real-world deployments, and interview showcases, demonstrating strong analytical, technical, and problem-solving capabilities.
+This project delivers a complete analytical ecosystem for battery health modelling — covering everything from data ingestion, phase separation, C-rate analysis and efficiency tracking to machine-learning-based degradation forecasting and SoH estimation.
